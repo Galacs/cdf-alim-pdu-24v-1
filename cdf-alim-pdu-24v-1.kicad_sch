@@ -9424,7 +9424,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "15k"
+		(property "Value" "68k"
 			(at 49.53 48.2599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9468,7 +9468,7 @@
 				)
 			)
 		)
-		(property "Basic" "Y"
+		(property "Basic" "E"
 			(at 52.07 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -9479,7 +9479,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Part #" "C25756"
+		(property "JLCPCB Part #" "C36871"
 			(at 52.07 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -9501,7 +9501,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "0402WGF1502TCE"
+		(property "Manufacturer Part Number" "0402WGF6802TCE"
 			(at 52.07 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -12941,7 +12941,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "49k9"
+		(property "Value" "47k"
 			(at 50.8 115.5699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12996,7 +12996,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Part #" "C23184"
+		(property "JLCPCB Part #" "C25819"
 			(at 53.34 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -13018,7 +13018,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "0603WAF4992T5E"
+		(property "Manufacturer Part Number" "0603WAF4702T5E"
 			(at 53.34 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -13270,7 +13270,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "1n"
+		(property "Value" "2n2"
 			(at 105.918 101.854 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13325,7 +13325,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Part #" "C1588"
+		(property "JLCPCB Part #" "C1604"
 			(at 102.87 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -13336,7 +13336,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "FH (Guangdong Fenghua Advanced Tech)"
 			(at 102.87 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -13347,7 +13347,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "CL10B102KB8NNNC"
+		(property "Manufacturer Part Number" "0603B222K500NT"
 			(at 102.87 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -13395,7 +13395,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "49k9"
+		(property "Value" "47k"
 			(at 50.8 173.9899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13450,7 +13450,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Part #" "C23184"
+		(property "JLCPCB Part #" "C25819"
 			(at 53.34 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -13472,7 +13472,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "0603WAF4992T5E"
+		(property "Manufacturer Part Number" "0603WAF4702T5E"
 			(at 53.34 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -19080,7 +19080,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "49k9"
+		(property "Value" "47k"
 			(at 49.53 58.4199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19135,7 +19135,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Part #" "C23184"
+		(property "JLCPCB Part #" "C25819"
 			(at 52.07 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -19157,7 +19157,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "0603WAF4992T5E"
+		(property "Manufacturer Part Number" "0603WAF4702T5E"
 			(at 52.07 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -20837,7 +20837,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "15k"
+		(property "Value" "39k"
 			(at 50.8 163.8299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20881,7 +20881,7 @@
 				)
 			)
 		)
-		(property "Basic" "Y"
+		(property "Basic" "E"
 			(at 53.34 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -20892,7 +20892,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Part #" "C25756"
+		(property "JLCPCB Part #" "C25783"
 			(at 53.34 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -20914,7 +20914,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "0402WGF1502TCE"
+		(property "Manufacturer Part Number" "0402WGF3902TCE"
 			(at 53.34 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -21831,7 +21831,7 @@
 				)
 			)
 		)
-		(property "Value" "4n7"
+		(property "Value" "1n"
 			(at 81.026 161.29 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21885,7 +21885,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Part #" "C1538"
+		(property "JLCPCB Part #" "C1523"
 			(at 83.82 160.02 90)
 			(hide yes)
 			(show_name no)
@@ -21907,7 +21907,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "0402B472K500NT"
+		(property "Manufacturer Part Number" "0402B102K500NT"
 			(at 83.82 160.02 90)
 			(hide yes)
 			(show_name no)
@@ -23326,7 +23326,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "1n"
+		(property "Value" "2n2"
 			(at 105.918 160.274 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23381,7 +23381,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Part #" "C1588"
+		(property "JLCPCB Part #" "C1604"
 			(at 102.87 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -23392,7 +23392,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "FH (Guangdong Fenghua Advanced Tech)"
 			(at 102.87 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -23403,7 +23403,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "CL10B102KB8NNNC"
+		(property "Manufacturer Part Number" "0603B222K500NT"
 			(at 102.87 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -27537,7 +27537,7 @@
 				)
 			)
 		)
-		(property "Value" "4n7"
+		(property "Value" "22n"
 			(at 79.756 45.72 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27591,7 +27591,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Part #" "C1538"
+		(property "JLCPCB Part #" "C1532"
 			(at 82.55 44.45 90)
 			(hide yes)
 			(show_name no)
@@ -27613,7 +27613,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "0402B472K500NT"
+		(property "Manufacturer Part Number" "0402B223K500NT"
 			(at 82.55 44.45 90)
 			(hide yes)
 			(show_name no)
@@ -30199,7 +30199,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "15k"
+		(property "Value" "39k"
 			(at 50.8 105.4099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30243,7 +30243,7 @@
 				)
 			)
 		)
-		(property "Basic" "Y"
+		(property "Basic" "E"
 			(at 53.34 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -30254,7 +30254,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Part #" "C25756"
+		(property "JLCPCB Part #" "C25783"
 			(at 53.34 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -30276,7 +30276,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "0402WGF1502TCE"
+		(property "Manufacturer Part Number" "0402WGF3902TCE"
 			(at 53.34 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -30323,7 +30323,7 @@
 				)
 			)
 		)
-		(property "Value" "4n7"
+		(property "Value" "1n"
 			(at 81.026 102.87 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30377,7 +30377,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Part #" "C1538"
+		(property "JLCPCB Part #" "C1523"
 			(at 83.82 101.6 90)
 			(hide yes)
 			(show_name no)
@@ -30399,7 +30399,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "0402B472K500NT"
+		(property "Manufacturer Part Number" "0402B102K500NT"
 			(at 83.82 101.6 90)
 			(hide yes)
 			(show_name no)
