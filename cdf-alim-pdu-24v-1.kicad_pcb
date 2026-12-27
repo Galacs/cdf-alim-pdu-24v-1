@@ -10,7 +10,7 @@
 	(title_block
 		(title "CDF Alim PDU 24V 1")
 		(date "2026-10-11")
-		(rev "01")
+		(rev "02")
 		(company "Rémi Ait-Younes")
 	)
 	(layers
@@ -38335,7 +38335,7 @@
 		(layer "Edge.Cuts")
 		(uuid "de5f3d05-3f53-46ab-ac64-6eeffebde853")
 	)
-	(gr_text "R01"
+	(gr_text "R02"
 		(at 139.75 85.75 90)
 		(layer "F.SilkS")
 		(uuid "26e11ef8-fff4-4d5c-b4cd-3b1628b04205")
@@ -38566,8 +38566,8 @@
 			(justify left bottom)
 		)
 	)
-	(gr_text "R01"
-		(at 119.243214 113.5 -0)
+	(gr_text "R02"
+		(at 119.243214 113.5 0)
 		(layer "B.SilkS")
 		(uuid "c809ffa8-6444-43ad-96a9-15c7a574017d")
 		(effects
