@@ -1,6 +1,6 @@
 # CDF Alim PDU 24V 1
 
-*2026-10-11 - 2026-10-11*
+*Rev 1: 2026-10-11 - 2026-10-11 | Rev 2: 2026-12-27 - 2026-12-27*
 
 24V power distribution unit for the CDF series with an 8A 24V input efuse, two 5A 24V output efuses, three 2A 24V efuses and 15 JST output connectors.
 
